@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "3.4.0"
+  version: "3.4.1"
 
 recipe:
   # https://github.com/conda/conda-build/issues/3933
@@ -9,8 +9,8 @@ recipe:
   version: ${{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/0f/a3/1c1891c4dc69a7ab51cc9fb9811482feb4d9bfea5558c7e29883cf9880d5/pytensor-${{ version }}.tar.gz
-  sha256: f18222d8d85e3fbd2648d372193089f24eaeff31e47d3bedae3805a02834f85f
+  url: https://files.pythonhosted.org/packages/cb/9f/3b231f708722346e5150ddcdfe64d0868d728cce43f878e9659b02044433/pytensor-${{ version }}.tar.gz
+  sha256: 358d4378e4a844caffa690010d7da554cb1b09c615cfd734e8b0ce70617cfc48
 
 build:
   number: 0
